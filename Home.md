@@ -1,1 +1,1 @@
-Com.Igniscor.Progressbar - is a cross-platform Xamarin.Forms plugin, allowing you to add different progress bars with a wide range of customization options that can be shared across iOS and Android.
+**Com.Igniscor.Progressbar** - is a cross-platform _Xamarin.Forms plugin_, allowing you to add different progress bars with a wide range of customization options that can be shared across iOS and Android.
