@@ -4,4 +4,7 @@
     * [Demo](https://github.com/chuvakpavel/Com.Igniscor/wiki/RadialProgressBar#radialprogressbar)
     * [Contents](https://github.com/chuvakpavel/Com.Igniscor/wiki/RadialProgressBar#contents)
     * [Examples](https://github.com/chuvakpavel/Com.Igniscor/wiki/RadialProgressBar#few-examples-of-use)
-
+  * [**DetailedProgressBar**](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar)
+    * [Demo](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#detailedprogressbar)
+    * [Contents](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#contents)
+    * [Examples](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#few-examples-of-use)
