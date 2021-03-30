@@ -5,17 +5,17 @@
 
 ### Contents:
 * [Few examples of use](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#few-examples-of-use)
-* [Orientation](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#barwidth-bindable-property)
-* [BorderWidth](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#barwidth-bindable-property)
-* [BorderColor](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#barwidth-bindable-property)
-* [OuterCornerRadius](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#barwidth-bindable-property)
-* [InnerCornerRadius](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#barwidth-bindable-property)
-* [ProgressTextOrientation](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#barwidth-bindable-property)
-* [TextPosition](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#barwidth-bindable-property)
-* [FontSize](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#barwidth-bindable-property)
-* [FontName](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#barwidth-bindable-property)
-* [StringFormat](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#barwidth-bindable-property)
-* [Colors](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#barwidth-bindable-property)
+* [Orientation](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#orientation-bindable-property)
+* [BorderWidth](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#borderwidth-bindable-property)
+* [BorderColor](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#bordercolor-bindable-property)
+* [OuterCornerRadius](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#barwidth-outercornerradius-property)
+* [InnerCornerRadius](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#innercornerradius-bindable-property)
+* [ProgressTextOrientation](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#progresstextorientation-bindable-property)
+* [TextPosition](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#textposition-bindable-property)
+* [FontSize](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#fontsize-bindable-property)
+* [FontName](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#fontname-bindable-property)
+* [StringFormat](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#stringformat-bindable-property)
+* [Colors](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#colors-bindable-properties)
 
 ***
 
@@ -233,7 +233,7 @@ TODO Code
 
 ***
 
-### ProgressTextOrientation Bindable Properties 
+### ProgressTextOrientation Bindable Property
 
 Progress bar text orientation (Start/Center/End). Default value is `Start`.
 
@@ -321,7 +321,7 @@ TODO Code
 
 ***
 
-### ProgressTextPosition Bindable Properties 
+### ProgressTextPosition Bindable Property 
 
 Progress bar text position (Start/Center/End/Relative/Attached). Default value is `Attached`.
 
