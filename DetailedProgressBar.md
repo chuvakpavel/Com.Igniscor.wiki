@@ -8,10 +8,10 @@
 * [Orientation](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#orientation-bindable-property)
 * [BorderWidth](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#borderwidth-bindable-property)
 * [BorderColor](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#bordercolor-bindable-property)
-* [OuterCornerRadius](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#barwidth-outercornerradius-property)
+* [OuterCornerRadius](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#outercornerradius-bindable-property)
 * [InnerCornerRadius](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#innercornerradius-bindable-property)
 * [ProgressTextOrientation](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#progresstextorientation-bindable-property)
-* [TextPosition](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#textposition-bindable-property)
+* [ProgressTextPosition](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#progresstextposition-bindable-property)
 * [FontSize](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#fontsize-bindable-property)
 * [FontName](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#fontname-bindable-property)
 * [StringFormat](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#stringformat-bindable-property)
@@ -82,6 +82,8 @@ TODO Code
 ```
 </p>
 </details>
+
+[Go to Contents](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#contents)
 
 ***
 
@@ -486,6 +488,8 @@ TODO Code
 </p>
 </details>
 
+[Go to Contents](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#contents)
+
 ***
 
 ### FontName Bindable Property
@@ -521,6 +525,8 @@ TODO Code
 </p>
 </details>
 
+[Go to Contents](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#contents)
+
 ***
 
 ### StringFormat Bindable Property
@@ -555,6 +561,8 @@ TODO Code
 ```
 </p>
 </details>
+
+[Go to Contents](https://github.com/chuvakpavel/Com.Igniscor/wiki/DetailedProgressBar#contents)
 
 ***
 
