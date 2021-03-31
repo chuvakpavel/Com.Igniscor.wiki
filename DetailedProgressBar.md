@@ -28,8 +28,27 @@
 <p>
 
 ```xaml
-TODO Code
+<progressBars:DetailedProgressBar
+   Orientation="Horizontal"
+   PercentageValue="{Binding PercentageValue}"
+   OuterCornerRadius="{Binding OuterCornerRadius}"
+   InnerCornerRadius="{Binding InnerCornerRadius}"
+   FontSize="{Binding FontSize}"
+   BorderWidth="{Binding BorderWidth}"
+   BorderColor="{Binding BorderColor}"
+   FontName="SansitaSwashed-Regular.ttf"
+   ProgressTextPosition="Attached"
+   ProgressTextOrientation="Center"
+   PrimaryTextColor="Black"
+   SecondaryTextColor="White"
+   StartProgressColor="#E7FD8C"
+   EndProgressColor="#91C035"
+   StartBackgroundColor="#1D00FB"
+   EndBackgroundColor="#FB0003"
+   HeightRequest="100"
+   VerticalOptions="Center" />
 ```
+
 </p>
 </details>
 
@@ -41,14 +60,33 @@ TODO Code
 <p>
 
 ```xaml
-TODO Code
+<progressBars:DetailedProgressBar
+   Orientation="Vertical"
+   PercentageValue="{Binding PercentageValue}"
+   OuterCornerRadius="{Binding OuterCornerRadius}"
+   InnerCornerRadius="{Binding InnerCornerRadius}"
+   FontSize="{Binding FontSize}"
+   BorderWidth="{Binding BorderWidth}"
+   BorderColor="{Binding BorderColor}"
+   FontName="SansitaSwashed-Regular.ttf"
+   ProgressTextPosition="Attached"
+   ProgressTextOrientation="Center"
+   PrimaryTextColor="Black"
+   SecondaryTextColor="White"
+   StartProgressColor="#E7FD8C"
+   EndProgressColor="#91C035"
+   StartBackgroundColor="#1D00FB"
+   EndBackgroundColor="#FB0003"
+   WidthRequest="100"
+   HorizontalOptions="Center" />
 ```
+
 </p>
 </details>
 
 ***
 
-You can see some of the DetailedProgressBar's properties_ with gifs and a small part of the code below.
+You can see some of the _DetailedProgressBar's properties_ with gifs and a small part of the code below.
 
 ### Orientation Bindable Property
 
@@ -78,8 +116,49 @@ or
 <p>
 
 ```xaml
-TODO Code
+<!-- Horizontal Progress Bar-->
+<progressBars:DetailedProgressBar
+   Orientation="Horizontal"
+   PercentageValue="{Binding PercentageValue}"
+   OuterCornerRadius="{Binding OuterCornerRadius}"
+   InnerCornerRadius="{Binding InnerCornerRadius}"
+   FontSize="{Binding FontSize}"
+   BorderWidth="{Binding BorderWidth}"
+   BorderColor="{Binding BorderColor}"
+   FontName="SansitaSwashed-Regular.ttf"
+   ProgressTextPosition="Attached"
+   ProgressTextOrientation="Center"
+   PrimaryTextColor="Black"
+   SecondaryTextColor="White"
+   StartProgressColor="#E7FD8C"
+   EndProgressColor="#91C035"
+   StartBackgroundColor="#1D00FB"
+   EndBackgroundColor="#FB0003"
+   HeightRequest="100"
+   VerticalOptions="Center" />
+
+<!-- Vertical Progress Bar-->
+<progressBars:DetailedProgressBar
+   Orientation="Vertical"
+   PercentageValue="{Binding PercentageValue}"
+   OuterCornerRadius="{Binding OuterCornerRadius}"
+   InnerCornerRadius="{Binding InnerCornerRadius}"
+   FontSize="{Binding FontSize}"
+   BorderWidth="{Binding BorderWidth}"
+   BorderColor="{Binding BorderColor}"
+   FontName="SansitaSwashed-Regular.ttf"
+   ProgressTextPosition="Attached"
+   ProgressTextOrientation="Center"
+   PrimaryTextColor="Black"
+   SecondaryTextColor="White"
+   StartProgressColor="#E7FD8C"
+   EndProgressColor="#91C035"
+   StartBackgroundColor="#1D00FB"
+   EndBackgroundColor="#FB0003"
+   WidthRequest="100"
+   HorizontalOptions="Center" />
 ```
+
 </p>
 </details>
 
@@ -115,8 +194,49 @@ or
 <p>
 
 ```xaml
-TODO Code
+<!-- Horizontal Progress Bar-->
+<progressBars:DetailedProgressBar
+   Orientation="Horizontal"
+   PercentageValue="{Binding PercentageValue}"
+   OuterCornerRadius="{Binding OuterCornerRadius}"
+   InnerCornerRadius="{Binding InnerCornerRadius}"
+   FontSize="{Binding FontSize}"
+   BorderWidth="{Binding BorderWidth}"
+   BorderColor="{Binding BorderColor}"
+   FontName="SansitaSwashed-Regular.ttf"
+   ProgressTextPosition="Attached"
+   ProgressTextOrientation="Center"
+   PrimaryTextColor="Black"
+   SecondaryTextColor="White"
+   StartProgressColor="#E7FD8C"
+   EndProgressColor="#91C035"
+   StartBackgroundColor="#1D00FB"
+   EndBackgroundColor="#FB0003"
+   HeightRequest="100"
+   VerticalOptions="Center" />
+
+<!-- Vertical Progress Bar-->
+<progressBars:DetailedProgressBar
+   Orientation="Vertical"
+   PercentageValue="{Binding PercentageValue}"
+   OuterCornerRadius="{Binding OuterCornerRadius}"
+   InnerCornerRadius="{Binding InnerCornerRadius}"
+   FontSize="{Binding FontSize}"
+   BorderWidth="{Binding BorderWidth}"
+   BorderColor="{Binding BorderColor}"
+   FontName="SansitaSwashed-Regular.ttf"
+   ProgressTextPosition="Attached"
+   ProgressTextOrientation="Center"
+   PrimaryTextColor="Black"
+   SecondaryTextColor="White"
+   StartProgressColor="#E7FD8C"
+   EndProgressColor="#91C035"
+   StartBackgroundColor="#1D00FB"
+   EndBackgroundColor="#FB0003"
+   WidthRequest="100"
+   HorizontalOptions="Center" />
 ```
+
 </p>
 </details>
 
@@ -152,8 +272,49 @@ or
 <p>
 
 ```xaml
-TODO Code
+<!-- Horizontal Progress Bar-->
+<progressBars:DetailedProgressBar
+   Orientation="Horizontal"
+   PercentageValue="{Binding PercentageValue}"
+   OuterCornerRadius="{Binding OuterCornerRadius}"
+   InnerCornerRadius="{Binding InnerCornerRadius}"
+   FontSize="{Binding FontSize}"
+   BorderWidth="{Binding BorderWidth}"
+   BorderColor="{Binding BorderColor}"
+   FontName="SansitaSwashed-Regular.ttf"
+   ProgressTextPosition="Attached"
+   ProgressTextOrientation="Center"
+   PrimaryTextColor="Black"
+   SecondaryTextColor="White"
+   StartProgressColor="#E7FD8C"
+   EndProgressColor="#91C035"
+   StartBackgroundColor="#1D00FB"
+   EndBackgroundColor="#FB0003"
+   HeightRequest="100"
+   VerticalOptions="Center" />
+
+<!-- Vertical Progress Bar-->
+<progressBars:DetailedProgressBar
+   Orientation="Vertical"
+   PercentageValue="{Binding PercentageValue}"
+   OuterCornerRadius="{Binding OuterCornerRadius}"
+   InnerCornerRadius="{Binding InnerCornerRadius}"
+   FontSize="{Binding FontSize}"
+   BorderWidth="{Binding BorderWidth}"
+   BorderColor="{Binding BorderColor}"
+   FontName="SansitaSwashed-Regular.ttf"
+   ProgressTextPosition="Attached"
+   ProgressTextOrientation="Center"
+   PrimaryTextColor="Black"
+   SecondaryTextColor="White"
+   StartProgressColor="#E7FD8C"
+   EndProgressColor="#91C035"
+   StartBackgroundColor="#1D00FB"
+   EndBackgroundColor="#FB0003"
+   WidthRequest="100"
+   HorizontalOptions="Center" />
 ```
+
 </p>
 </details>
 
@@ -189,8 +350,49 @@ or
 <p>
 
 ```xaml
-TODO Code
+<!-- Horizontal Progress Bar-->
+<progressBars:DetailedProgressBar
+   Orientation="Horizontal"
+   PercentageValue="{Binding PercentageValue}"
+   OuterCornerRadius="{Binding OuterCornerRadius}"
+   InnerCornerRadius="{Binding InnerCornerRadius}"
+   FontSize="{Binding FontSize}"
+   BorderWidth="{Binding BorderWidth}"
+   BorderColor="{Binding BorderColor}"
+   FontName="SansitaSwashed-Regular.ttf"
+   ProgressTextPosition="Attached"
+   ProgressTextOrientation="Center"
+   PrimaryTextColor="Black"
+   SecondaryTextColor="White"
+   StartProgressColor="#E7FD8C"
+   EndProgressColor="#91C035"
+   StartBackgroundColor="#1D00FB"
+   EndBackgroundColor="#FB0003"
+   HeightRequest="100"
+   VerticalOptions="Center" />
+
+<!-- Vertical Progress Bar-->
+<progressBars:DetailedProgressBar
+   Orientation="Vertical"
+   PercentageValue="{Binding PercentageValue}"
+   OuterCornerRadius="{Binding OuterCornerRadius}"
+   InnerCornerRadius="{Binding InnerCornerRadius}"
+   FontSize="{Binding FontSize}"
+   BorderWidth="{Binding BorderWidth}"
+   BorderColor="{Binding BorderColor}"
+   FontName="SansitaSwashed-Regular.ttf"
+   ProgressTextPosition="Attached"
+   ProgressTextOrientation="Center"
+   PrimaryTextColor="Black"
+   SecondaryTextColor="White"
+   StartProgressColor="#E7FD8C"
+   EndProgressColor="#91C035"
+   StartBackgroundColor="#1D00FB"
+   EndBackgroundColor="#FB0003"
+   WidthRequest="100"
+   HorizontalOptions="Center" />
 ```
+
 </p>
 </details>
 
@@ -226,8 +428,49 @@ or
 <p>
 
 ```xaml
-TODO Code
+<!-- Horizontal Progress Bar-->
+<progressBars:DetailedProgressBar
+   Orientation="Horizontal"
+   PercentageValue="{Binding PercentageValue}"
+   OuterCornerRadius="{Binding OuterCornerRadius}"
+   InnerCornerRadius="{Binding InnerCornerRadius}"
+   FontSize="{Binding FontSize}"
+   BorderWidth="{Binding BorderWidth}"
+   BorderColor="{Binding BorderColor}"
+   FontName="SansitaSwashed-Regular.ttf"
+   ProgressTextPosition="Attached"
+   ProgressTextOrientation="Center"
+   PrimaryTextColor="Black"
+   SecondaryTextColor="White"
+   StartProgressColor="#E7FD8C"
+   EndProgressColor="#91C035"
+   StartBackgroundColor="#1D00FB"
+   EndBackgroundColor="#FB0003"
+   HeightRequest="100"
+   VerticalOptions="Center" />
+
+<!-- Vertical Progress Bar-->
+<progressBars:DetailedProgressBar
+   Orientation="Vertical"
+   PercentageValue="{Binding PercentageValue}"
+   OuterCornerRadius="{Binding OuterCornerRadius}"
+   InnerCornerRadius="{Binding InnerCornerRadius}"
+   FontSize="{Binding FontSize}"
+   BorderWidth="{Binding BorderWidth}"
+   BorderColor="{Binding BorderColor}"
+   FontName="SansitaSwashed-Regular.ttf"
+   ProgressTextPosition="Attached"
+   ProgressTextOrientation="Center"
+   PrimaryTextColor="Black"
+   SecondaryTextColor="White"
+   StartProgressColor="#E7FD8C"
+   EndProgressColor="#91C035"
+   StartBackgroundColor="#1D00FB"
+   EndBackgroundColor="#FB0003"
+   WidthRequest="100"
+   HorizontalOptions="Center" />
 ```
+
 </p>
 </details>
 
@@ -267,8 +510,49 @@ or
 <p>
 
 ```xaml
-TODO Code
+<!-- Horizontal Progress Bar-->
+<progressBars:DetailedProgressBar
+   Orientation="Horizontal"
+   PercentageValue="{Binding PercentageValue}"
+   OuterCornerRadius="{Binding OuterCornerRadius}"
+   InnerCornerRadius="{Binding InnerCornerRadius}"
+   FontSize="{Binding FontSize}"
+   BorderWidth="{Binding BorderWidth}"
+   BorderColor="{Binding BorderColor}"
+   FontName="SansitaSwashed-Regular.ttf"
+   ProgressTextPosition="Attached"
+   ProgressTextOrientation="Start"
+   PrimaryTextColor="Black"
+   SecondaryTextColor="Black"
+   StartProgressColor="#E7FD8C"
+   EndProgressColor="#91C035"
+   StartBackgroundColor="#1D00FB"
+   EndBackgroundColor="#FB0003"
+   HeightRequest="100"
+   VerticalOptions="Center" />
+
+<!-- Vertical Progress Bar-->
+<progressBars:DetailedProgressBar
+   Orientation="Vertical"
+   PercentageValue="{Binding PercentageValue}"
+   OuterCornerRadius="{Binding OuterCornerRadius}"
+   InnerCornerRadius="{Binding InnerCornerRadius}"
+   FontSize="{Binding FontSize}"
+   BorderWidth="{Binding BorderWidth}"
+   BorderColor="{Binding BorderColor}"
+   FontName="SansitaSwashed-Regular.ttf"
+   ProgressTextPosition="Attached"
+   ProgressTextOrientation="Start"
+   PrimaryTextColor="Black"
+   SecondaryTextColor="Black"
+   StartProgressColor="#E7FD8C"
+   EndProgressColor="#91C035"
+   StartBackgroundColor="#1D00FB"
+   EndBackgroundColor="#FB0003"
+   WidthRequest="100"
+   HorizontalOptions="Center" />
 ```
+
 </p>
 </details>
 
@@ -289,8 +573,49 @@ TODO Code
 <p>
 
 ```xaml
-TODO Code
+<!-- Horizontal Progress Bar-->
+<progressBars:DetailedProgressBar
+   Orientation="Horizontal"
+   PercentageValue="{Binding PercentageValue}"
+   OuterCornerRadius="{Binding OuterCornerRadius}"
+   InnerCornerRadius="{Binding InnerCornerRadius}"
+   FontSize="{Binding FontSize}"
+   BorderWidth="{Binding BorderWidth}"
+   BorderColor="{Binding BorderColor}"
+   FontName="SansitaSwashed-Regular.ttf"
+   ProgressTextPosition="Attached"
+   ProgressTextOrientation="Center"
+   PrimaryTextColor="Black"
+   SecondaryTextColor="Black"
+   StartProgressColor="#E7FD8C"
+   EndProgressColor="#91C035"
+   StartBackgroundColor="#1D00FB"
+   EndBackgroundColor="#FB0003"
+   HeightRequest="100"
+   VerticalOptions="Center" />
+
+<!-- Vertical Progress Bar-->
+<progressBars:DetailedProgressBar
+   Orientation="Vertical"
+   PercentageValue="{Binding PercentageValue}"
+   OuterCornerRadius="{Binding OuterCornerRadius}"
+   InnerCornerRadius="{Binding InnerCornerRadius}"
+   FontSize="{Binding FontSize}"
+   BorderWidth="{Binding BorderWidth}"
+   BorderColor="{Binding BorderColor}"
+   FontName="SansitaSwashed-Regular.ttf"
+   ProgressTextPosition="Attached"
+   ProgressTextOrientation="Center"
+   PrimaryTextColor="Black"
+   SecondaryTextColor="Black"
+   StartProgressColor="#E7FD8C"
+   EndProgressColor="#91C035"
+   StartBackgroundColor="#1D00FB"
+   EndBackgroundColor="#FB0003"
+   WidthRequest="100"
+   HorizontalOptions="Center" />
 ```
+
 </p>
 </details>
 
@@ -311,8 +636,49 @@ TODO Code
 <p>
 
 ```xaml
-TODO Code
+<!-- Horizontal Progress Bar-->
+<progressBars:DetailedProgressBar
+   Orientation="Horizontal"
+   PercentageValue="{Binding PercentageValue}"
+   OuterCornerRadius="{Binding OuterCornerRadius}"
+   InnerCornerRadius="{Binding InnerCornerRadius}"
+   FontSize="{Binding FontSize}"
+   BorderWidth="{Binding BorderWidth}"
+   BorderColor="{Binding BorderColor}"
+   FontName="SansitaSwashed-Regular.ttf"
+   ProgressTextPosition="Attached"
+   ProgressTextOrientation="End"
+   PrimaryTextColor="Black"
+   SecondaryTextColor="Black"
+   StartProgressColor="#E7FD8C"
+   EndProgressColor="#91C035"
+   StartBackgroundColor="#1D00FB"
+   EndBackgroundColor="#FB0003"
+   HeightRequest="100"
+   VerticalOptions="Center" />
+
+<!-- Vertical Progress Bar-->
+<progressBars:DetailedProgressBar
+   Orientation="Vertical"
+   PercentageValue="{Binding PercentageValue}"
+   OuterCornerRadius="{Binding OuterCornerRadius}"
+   InnerCornerRadius="{Binding InnerCornerRadius}"
+   FontSize="{Binding FontSize}"
+   BorderWidth="{Binding BorderWidth}"
+   BorderColor="{Binding BorderColor}"
+   FontName="SansitaSwashed-Regular.ttf"
+   ProgressTextPosition="Attached"
+   ProgressTextOrientation="End"
+   PrimaryTextColor="Black"
+   SecondaryTextColor="Black"
+   StartProgressColor="#E7FD8C"
+   EndProgressColor="#91C035"
+   StartBackgroundColor="#1D00FB"
+   EndBackgroundColor="#FB0003"
+   WidthRequest="100"
+   HorizontalOptions="Center" />
 ```
+
 </p>
 </details>
 
@@ -355,8 +721,49 @@ or
 <p>
 
 ```xaml
-TODO Code
+<!-- Horizontal Progress Bar-->
+<progressBars:DetailedProgressBar
+   Orientation="Horizontal"
+   PercentageValue="{Binding PercentageValue}"
+   OuterCornerRadius="{Binding OuterCornerRadius}"
+   InnerCornerRadius="{Binding InnerCornerRadius}"
+   FontSize="{Binding FontSize}"
+   BorderWidth="{Binding BorderWidth}"
+   BorderColor="{Binding BorderColor}"
+   FontName="SansitaSwashed-Regular.ttf"
+   ProgressTextPosition="Start"
+   ProgressTextOrientation="Center"
+   PrimaryTextColor="Black"
+   SecondaryTextColor="Black"
+   StartProgressColor="#E7FD8C"
+   EndProgressColor="#91C035"
+   StartBackgroundColor="#1D00FB"
+   EndBackgroundColor="#FB0003"
+   HeightRequest="100"
+   VerticalOptions="Center" />
+
+<!-- Vertical Progress Bar-->
+<progressBars:DetailedProgressBar
+   Orientation="Vertical"
+   PercentageValue="{Binding PercentageValue}"
+   OuterCornerRadius="{Binding OuterCornerRadius}"
+   InnerCornerRadius="{Binding InnerCornerRadius}"
+   FontSize="{Binding FontSize}"
+   BorderWidth="{Binding BorderWidth}"
+   BorderColor="{Binding BorderColor}"
+   FontName="SansitaSwashed-Regular.ttf"
+   ProgressTextPosition="Start"
+   ProgressTextOrientation="Center"
+   PrimaryTextColor="Black"
+   SecondaryTextColor="Black"
+   StartProgressColor="#E7FD8C"
+   EndProgressColor="#91C035"
+   StartBackgroundColor="#1D00FB"
+   EndBackgroundColor="#FB0003"
+   WidthRequest="100"
+   HorizontalOptions="Center" />
 ```
+
 </p>
 </details>
 
@@ -377,8 +784,49 @@ TODO Code
 <p>
 
 ```xaml
-TODO Code
+<!-- Horizontal Progress Bar-->
+<progressBars:DetailedProgressBar
+   Orientation="Horizontal"
+   PercentageValue="{Binding PercentageValue}"
+   OuterCornerRadius="{Binding OuterCornerRadius}"
+   InnerCornerRadius="{Binding InnerCornerRadius}"
+   FontSize="{Binding FontSize}"
+   BorderWidth="{Binding BorderWidth}"
+   BorderColor="{Binding BorderColor}"
+   FontName="SansitaSwashed-Regular.ttf"
+   ProgressTextPosition="Center"
+   ProgressTextOrientation="Center"
+   PrimaryTextColor="Black"
+   SecondaryTextColor="Black"
+   StartProgressColor="#E7FD8C"
+   EndProgressColor="#91C035"
+   StartBackgroundColor="#1D00FB"
+   EndBackgroundColor="#FB0003"
+   HeightRequest="100"
+   VerticalOptions="Center" />
+
+<!-- Vertical Progress Bar-->
+<progressBars:DetailedProgressBar
+   Orientation="Vertical"
+   PercentageValue="{Binding PercentageValue}"
+   OuterCornerRadius="{Binding OuterCornerRadius}"
+   InnerCornerRadius="{Binding InnerCornerRadius}"
+   FontSize="{Binding FontSize}"
+   BorderWidth="{Binding BorderWidth}"
+   BorderColor="{Binding BorderColor}"
+   FontName="SansitaSwashed-Regular.ttf"
+   ProgressTextPosition="Center"
+   ProgressTextOrientation="Center"
+   PrimaryTextColor="Black"
+   SecondaryTextColor="Black"
+   StartProgressColor="#E7FD8C"
+   EndProgressColor="#91C035"
+   StartBackgroundColor="#1D00FB"
+   EndBackgroundColor="#FB0003"
+   WidthRequest="100"
+   HorizontalOptions="Center" />
 ```
+
 </p>
 </details>
 
@@ -399,8 +847,49 @@ TODO Code
 <p>
 
 ```xaml
-TODO Code
+<!-- Horizontal Progress Bar-->
+<progressBars:DetailedProgressBar
+   Orientation="Horizontal"
+   PercentageValue="{Binding PercentageValue}"
+   OuterCornerRadius="{Binding OuterCornerRadius}"
+   InnerCornerRadius="{Binding InnerCornerRadius}"
+   FontSize="{Binding FontSize}"
+   BorderWidth="{Binding BorderWidth}"
+   BorderColor="{Binding BorderColor}"
+   FontName="SansitaSwashed-Regular.ttf"
+   ProgressTextPosition="End"
+   ProgressTextOrientation="Center"
+   PrimaryTextColor="Black"
+   SecondaryTextColor="Black"
+   StartProgressColor="#E7FD8C"
+   EndProgressColor="#91C035"
+   StartBackgroundColor="#1D00FB"
+   EndBackgroundColor="#FB0003"
+   HeightRequest="100"
+   VerticalOptions="Center" />
+
+<!-- Vertical Progress Bar-->
+<progressBars:DetailedProgressBar
+   Orientation="Vertical"
+   PercentageValue="{Binding PercentageValue}"
+   OuterCornerRadius="{Binding OuterCornerRadius}"
+   InnerCornerRadius="{Binding InnerCornerRadius}"
+   FontSize="{Binding FontSize}"
+   BorderWidth="{Binding BorderWidth}"
+   BorderColor="{Binding BorderColor}"
+   FontName="SansitaSwashed-Regular.ttf"
+   ProgressTextPosition="End"
+   ProgressTextOrientation="Center"
+   PrimaryTextColor="Black"
+   SecondaryTextColor="Black"
+   StartProgressColor="#E7FD8C"
+   EndProgressColor="#91C035"
+   StartBackgroundColor="#1D00FB"
+   EndBackgroundColor="#FB0003"
+   WidthRequest="100"
+   HorizontalOptions="Center" />
 ```
+
 </p>
 </details>
 
@@ -421,8 +910,49 @@ TODO Code
 <p>
 
 ```xaml
-TODO Code
+<!-- Horizontal Progress Bar-->
+<progressBars:DetailedProgressBar
+   Orientation="Horizontal"
+   PercentageValue="{Binding PercentageValue}"
+   OuterCornerRadius="{Binding OuterCornerRadius}"
+   InnerCornerRadius="{Binding InnerCornerRadius}"
+   FontSize="{Binding FontSize}"
+   BorderWidth="{Binding BorderWidth}"
+   BorderColor="{Binding BorderColor}"
+   FontName="SansitaSwashed-Regular.ttf"
+   ProgressTextPosition="Attached"
+   ProgressTextOrientation="Center"
+   PrimaryTextColor="Black"
+   SecondaryTextColor="Black"
+   StartProgressColor="#E7FD8C"
+   EndProgressColor="#91C035"
+   StartBackgroundColor="#1D00FB"
+   EndBackgroundColor="#FB0003"
+   HeightRequest="100"
+   VerticalOptions="Center" />
+
+<!-- Vertical Progress Bar-->
+<progressBars:DetailedProgressBar
+   Orientation="Vertical"
+   PercentageValue="{Binding PercentageValue}"
+   OuterCornerRadius="{Binding OuterCornerRadius}"
+   InnerCornerRadius="{Binding InnerCornerRadius}"
+   FontSize="{Binding FontSize}"
+   BorderWidth="{Binding BorderWidth}"
+   BorderColor="{Binding BorderColor}"
+   FontName="SansitaSwashed-Regular.ttf"
+   ProgressTextPosition="Attached"
+   ProgressTextOrientation="Center"
+   PrimaryTextColor="Black"
+   SecondaryTextColor="Black"
+   StartProgressColor="#E7FD8C"
+   EndProgressColor="#91C035"
+   StartBackgroundColor="#1D00FB"
+   EndBackgroundColor="#FB0003"
+   WidthRequest="100"
+   HorizontalOptions="Center" />
 ```
+
 </p>
 </details>
 
@@ -443,8 +973,49 @@ TODO Code
 <p>
 
 ```xaml
-TODO Code
+<!-- Horizontal Progress Bar-->
+<progressBars:DetailedProgressBar
+   Orientation="Horizontal"
+   PercentageValue="{Binding PercentageValue}"
+   OuterCornerRadius="{Binding OuterCornerRadius}"
+   InnerCornerRadius="{Binding InnerCornerRadius}"
+   FontSize="{Binding FontSize}"
+   BorderWidth="{Binding BorderWidth}"
+   BorderColor="{Binding BorderColor}"
+   FontName="SansitaSwashed-Regular.ttf"
+   ProgressTextPosition="Relative"
+   ProgressTextOrientation="Center"
+   PrimaryTextColor="Black"
+   SecondaryTextColor="Black"
+   StartProgressColor="#E7FD8C"
+   EndProgressColor="#91C035"
+   StartBackgroundColor="#1D00FB"
+   EndBackgroundColor="#FB0003"
+   HeightRequest="100"
+   VerticalOptions="Center" />
+
+<!-- Vertical Progress Bar-->
+<progressBars:DetailedProgressBar
+   Orientation="Vertical"
+   PercentageValue="{Binding PercentageValue}"
+   OuterCornerRadius="{Binding OuterCornerRadius}"
+   InnerCornerRadius="{Binding InnerCornerRadius}"
+   FontSize="{Binding FontSize}"
+   BorderWidth="{Binding BorderWidth}"
+   BorderColor="{Binding BorderColor}"
+   FontName="SansitaSwashed-Regular.ttf"
+   ProgressTextPosition="Relative"
+   ProgressTextOrientation="Center"
+   PrimaryTextColor="Black"
+   SecondaryTextColor="Black"
+   StartProgressColor="#E7FD8C"
+   EndProgressColor="#91C035"
+   StartBackgroundColor="#1D00FB"
+   EndBackgroundColor="#FB0003"
+   WidthRequest="100"
+   HorizontalOptions="Center" />
 ```
+
 </p>
 </details>
 
@@ -483,8 +1054,49 @@ or
 <p>
 
 ```xaml
-TODO Code
+<!-- Horizontal Progress Bar-->
+<progressBars:DetailedProgressBar
+   Orientation="Horizontal"
+   PercentageValue="{Binding PercentageValue}"
+   OuterCornerRadius="{Binding OuterCornerRadius}"
+   InnerCornerRadius="{Binding InnerCornerRadius}"
+   FontSize="{Binding FontSize}"
+   BorderWidth="{Binding BorderWidth}"
+   BorderColor="{Binding BorderColor}"
+   FontName="SansitaSwashed-Regular.ttf"
+   ProgressTextPosition="Attached"
+   ProgressTextOrientation="Center"
+   PrimaryTextColor="Black"
+   SecondaryTextColor="Black"
+   StartProgressColor="#E7FD8C"
+   EndProgressColor="#91C035"
+   StartBackgroundColor="#1D00FB"
+   EndBackgroundColor="#FB0003"
+   HeightRequest="100"
+   VerticalOptions="Center" />
+
+<!-- Vertical Progress Bar-->
+<progressBars:DetailedProgressBar
+   Orientation="Vertical"
+   PercentageValue="{Binding PercentageValue}"
+   OuterCornerRadius="{Binding OuterCornerRadius}"
+   InnerCornerRadius="{Binding InnerCornerRadius}"
+   FontSize="{Binding FontSize}"
+   BorderWidth="{Binding BorderWidth}"
+   BorderColor="{Binding BorderColor}"
+   FontName="SansitaSwashed-Regular.ttf"
+   ProgressTextPosition="Attached"
+   ProgressTextOrientation="Center"
+   PrimaryTextColor="Black"
+   SecondaryTextColor="Black"
+   StartProgressColor="#E7FD8C"
+   EndProgressColor="#91C035"
+   StartBackgroundColor="#1D00FB"
+   EndBackgroundColor="#FB0003"
+   WidthRequest="100"
+   HorizontalOptions="Center" />
 ```
+
 </p>
 </details>
 
@@ -520,8 +1132,49 @@ or
 <p>
 
 ```xaml
-TODO Code
+<!-- Horizontal Progress Bar-->
+<progressBars:DetailedProgressBar
+   Orientation="Horizontal"
+   PercentageValue="{Binding PercentageValue}"
+   OuterCornerRadius="{Binding OuterCornerRadius}"
+   InnerCornerRadius="{Binding InnerCornerRadius}"
+   FontSize="{Binding FontSize}"
+   BorderWidth="{Binding BorderWidth}"
+   BorderColor="{Binding BorderColor}"
+   FontName="SansitaSwashed-Regular.ttf"
+   ProgressTextPosition="Attached"
+   ProgressTextOrientation="Center"
+   PrimaryTextColor="Black"
+   SecondaryTextColor="White"
+   StartProgressColor="#E7FD8C"
+   EndProgressColor="#91C035"
+   StartBackgroundColor="#1D00FB"
+   EndBackgroundColor="#FB0003"
+   HeightRequest="100"
+   VerticalOptions="Center" />
+
+<!-- Vertical Progress Bar-->
+<progressBars:DetailedProgressBar
+   Orientation="Vertical"
+   PercentageValue="{Binding PercentageValue}"
+   OuterCornerRadius="{Binding OuterCornerRadius}"
+   InnerCornerRadius="{Binding InnerCornerRadius}"
+   FontSize="{Binding FontSize}"
+   BorderWidth="{Binding BorderWidth}"
+   BorderColor="{Binding BorderColor}"
+   FontName="SansitaSwashed-Regular.ttf"
+   ProgressTextPosition="Attached"
+   ProgressTextOrientation="Center"
+   PrimaryTextColor="Black"
+   SecondaryTextColor="White"
+   StartProgressColor="#E7FD8C"
+   EndProgressColor="#91C035"
+   StartBackgroundColor="#1D00FB"
+   EndBackgroundColor="#FB0003"
+   WidthRequest="100"
+   HorizontalOptions="Center" />
 ```
+
 </p>
 </details>
 
@@ -557,8 +1210,51 @@ or
 <p>
 
 ```xaml
-TODO Code
+<!-- Horizontal Progress Bar-->
+<progressBars:DetailedProgressBar
+   Orientation="Horizontal"
+   PercentageValue="{Binding PercentageValue}"
+   StringFormat="{}{0:0}%"
+   OuterCornerRadius="{Binding OuterCornerRadius}"
+   InnerCornerRadius="{Binding InnerCornerRadius}"
+   FontSize="{Binding FontSize}"
+   BorderWidth="{Binding BorderWidth}"
+   BorderColor="{Binding BorderColor}"
+   FontName="SansitaSwashed-Regular.ttf"
+   ProgressTextPosition="Attached"
+   ProgressTextOrientation="Center"
+   PrimaryTextColor="Black"
+   SecondaryTextColor="White"
+   StartProgressColor="#E7FD8C"
+   EndProgressColor="#91C035"
+   StartBackgroundColor="#1D00FB"
+   EndBackgroundColor="#FB0003"
+   HeightRequest="100"
+   VerticalOptions="Center" />
+
+<!-- Vertical Progress Bar-->
+<progressBars:DetailedProgressBar
+   Orientation="Vertical"
+   PercentageValue="{Binding PercentageValue}"
+   StringFormat="{}{0:0}%"
+   OuterCornerRadius="{Binding OuterCornerRadius}"
+   InnerCornerRadius="{Binding InnerCornerRadius}"
+   FontSize="{Binding FontSize}"
+   BorderWidth="{Binding BorderWidth}"
+   BorderColor="{Binding BorderColor}"
+   FontName="SansitaSwashed-Regular.ttf"
+   ProgressTextPosition="Attached"
+   ProgressTextOrientation="Center"
+   PrimaryTextColor="Black"
+   SecondaryTextColor="White"
+   StartProgressColor="#E7FD8C"
+   EndProgressColor="#91C035"
+   StartBackgroundColor="#1D00FB"
+   EndBackgroundColor="#FB0003"
+   WidthRequest="100"
+   HorizontalOptions="Center" />
 ```
+
 </p>
 </details>
 
@@ -604,8 +1300,49 @@ or
 <p>
 
 ```xaml
-TODO Code
+<!-- Horizontal Progress Bar-->
+<progressBars:DetailedProgressBar
+   Orientation="Horizontal"
+   PercentageValue="{Binding PercentageValue}"
+   OuterCornerRadius="{Binding OuterCornerRadius}"
+   InnerCornerRadius="{Binding InnerCornerRadius}"
+   FontSize="{Binding FontSize}"
+   BorderWidth="{Binding BorderWidth}"
+   BorderColor="{Binding BorderColor}"
+   FontName="SansitaSwashed-Regular.ttf"
+   ProgressTextPosition="Attached"
+   ProgressTextOrientation="Center"
+   PrimaryTextColor="Black"
+   SecondaryTextColor="White"
+   StartProgressColor="#E7FD8C"
+   EndProgressColor="#91C035"
+   StartBackgroundColor="#1D00FB"
+   EndBackgroundColor="#FB0003"
+   HeightRequest="100"
+   VerticalOptions="Center" />
+
+<!-- Vertical Progress Bar-->
+<progressBars:DetailedProgressBar
+   Orientation="Vertical"
+   PercentageValue="{Binding PercentageValue}"
+   OuterCornerRadius="{Binding OuterCornerRadius}"
+   InnerCornerRadius="{Binding InnerCornerRadius}"
+   FontSize="{Binding FontSize}"
+   BorderWidth="{Binding BorderWidth}"
+   BorderColor="{Binding BorderColor}"
+   FontName="SansitaSwashed-Regular.ttf"
+   ProgressTextPosition="Attached"
+   ProgressTextOrientation="Center"
+   PrimaryTextColor="Black"
+   SecondaryTextColor="White"
+   StartProgressColor="#E7FD8C"
+   EndProgressColor="#91C035"
+   StartBackgroundColor="#1D00FB"
+   EndBackgroundColor="#FB0003"
+   WidthRequest="100"
+   HorizontalOptions="Center" />
 ```
+
 </p>
 </details>
 
